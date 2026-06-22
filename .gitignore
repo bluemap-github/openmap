@@ -3,3 +3,23 @@
 /nbproject/private/
 /build/
 /dist/
+/target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Java build artifacts
+*.class
+
+# OS-generated files
+.DS_Store
+Thumbs.db
