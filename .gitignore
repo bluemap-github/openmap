@@ -1,5 +1,23 @@
-/classes
-/package
-/nbproject/private/
+# Build output
+/classes/
+/package/
 /build/
 /dist/
+/target/
+
+# IDE metadata
+/nbproject/private/
+/.settings/
+/.classpath
+/.project
+/.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and local environment
+*.log
+.env
+.env.*
