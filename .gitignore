@@ -1,16 +1,21 @@
 # Build output
-/classes/
-/package/
-/build/
-/dist/
-/target/
+classes/
+package/
+build/
+dist/
+target/
+*.class
+*.jar
+*.war
+*.ear
 
 # IDE metadata
-/nbproject/private/
-/.settings/
-/.classpath
-/.project
-/.idea/
+nbproject/private/
+.settings/
+.classpath
+.project
+.factorypath
+.idea/
 *.iml
 
 # OS files
